@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Prashasti</h1>
+<h1 align="center">Hi, I am Prashasti</h1>
 <h3 align="center">AI engineer building retrieval and agentic systems that cite their sources, measure their quality, and say "I don't know" instead of guessing</h3>
 
 <p align="center">
