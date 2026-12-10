@@ -2,9 +2,9 @@
 <h3 align="center">AI engineer building retrieval and agentic systems that cite their sources, measure their quality, and respond "I do not know" rather than guess</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/prashasti-srivastava-7bb41711b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/MS_Data_Science_%26_AI-USF-00543C?style=for-the-badge&labelColor=1E3A5F" alt="MS Data Science and AI, University of San Francisco">
-  <img src="https://img.shields.io/badge/9_years-in_data-6E40C9?style=for-the-badge&labelColor=1E3A5F" alt="9 years in data">
+  <a href="https://www.linkedin.com/in/prashasti-srivastava-7bb41711b"><img src="https://img.shields.io/badge/LinkedIn-0A84FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <img src="https://img.shields.io/badge/MS_Data_Science_%26_AI-USF-16A34A?style=for-the-badge&labelColor=2563EB" alt="MS Data Science and AI, University of San Francisco">
+  <img src="https://img.shields.io/badge/9_years-in_data-9333EA?style=for-the-badge&labelColor=0891B2" alt="9 years in data">
 </p>
 
 <p align="center"><b>Visa · BCG · Optum · Genpact · IBM</b></p>
