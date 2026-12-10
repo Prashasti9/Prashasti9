@@ -1,9 +1,9 @@
-<h1 align="center">Hi, I am Prashasti</h1>
-<h3 align="center">AI engineer building retrieval and agentic systems that cite their sources, measure their quality, and say "I don't know" instead of guessing</h3>
+<h1 align="center">Hello, I am Prashasti</h1>
+<h3 align="center">AI engineer building retrieval and agentic systems that cite their sources, measure their quality, and respond "I do not know" rather than guess</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/prashasti-srivastava-7bb41711b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/MS_Data_Science_%26_AI-USF-00543C?style=for-the-badge&labelColor=1E3A5F" alt="MS Data Science & AI, USF">
+  <img src="https://img.shields.io/badge/MS_Data_Science_%26_AI-USF-00543C?style=for-the-badge&labelColor=1E3A5F" alt="MS Data Science and AI, University of San Francisco">
   <img src="https://img.shields.io/badge/9_years-in_data-6E40C9?style=for-the-badge&labelColor=1E3A5F" alt="9 years in data">
 </p>
 
@@ -11,55 +11,55 @@
 
 ---
 
-### What I build
+### Areas of Expertise
 
-| Focus | How |
+| Focus | Approach |
 |---|---|
-| **Grounded RAG** | Hybrid retrieval, reranking, citation checks, honest refusals |
-| **Measured quality** | Golden eval sets, Ragas scoring, CI gates that block regressions |
-| **Agentic workflows** | LangGraph state machines, tool use, evidence-linked outputs |
-| **Data pipelines** | Spark, SQL star schemas, orchestration, free-tier deployment |
+| **Grounded RAG** | Hybrid retrieval, reranking, citation verification, and transparent refusals |
+| **Measured Quality** | Golden evaluation sets, Ragas scoring, and CI gates that block regressions |
+| **Agentic Workflows** | LangGraph state machines, tool use, and evidence-linked outputs |
+| **Data Pipelines** | Spark, SQL star schemas, orchestration, and free-tier deployment |
 
 ---
 
-### Featured projects
+### Featured Projects
 
-#### [FDA GuidanceRAG](https://github.com/Prashasti9/FDA_GuidanceRAG): ask FDA guidance a question, get a cited answer or an honest "I don't know"
-- **What:** RAG over 84 FDA CMC guidance documents. Every sentence must cite a source passage, checked by a validator.
-- **How:** four switchable retrieval stacks (vector, BM25 hybrid, two cross-encoder rerankers); a LangGraph flow retries once, then refuses
-- **Result:** Recall@5 **92%**, faithfulness **0.98**, **12/12** unanswerable questions refused; a GitHub Actions gate blocks any PR that lowers quality
+#### [FDA GuidanceRAG](https://github.com/Prashasti9/FDA_GuidanceRAG): cited answers to FDA guidance questions, or a transparent "I do not know"
+- **Overview:** A retrieval-augmented generation system over 84 FDA CMC guidance documents. Every sentence must cite a source passage, and a validator verifies each citation.
+- **Approach:** Four switchable retrieval stacks (vector, BM25 hybrid, and two cross-encoder rerankers). A LangGraph flow retries once and then refuses to answer.
+- **Results:** Recall@5 of **92%**, faithfulness of **0.98**, and **12 of 12** unanswerable questions correctly refused. A GitHub Actions gate blocks any pull request that lowers quality.
 - **Stack:** Python · LangGraph · OpenAI · ChromaDB · Ragas · [Live demo](https://prashasti9.github.io/FDA_GuidanceRAG/)
 
-#### [Founder Compass](https://github.com/Prashasti9/founder-compass): evidence-backed VC deal sourcing
-- **What:** pulls public signals from GitHub, Hacker News, arXiv and YC, then scores each person on three separate axes with GPT-4o
-- **How:** every score links back to its source. Thin evidence is marked *unscorable*, and memo gaps are flagged instead of filled in.
-- **Team:** 4 people, Hack-Nation Global AI Hackathon · [Live demo](https://foundercompass.world)
+#### [Founder Compass](https://github.com/Prashasti9/founder-compass): evidence-backed venture capital deal sourcing
+- **Overview:** Collects public signals from GitHub, Hacker News, arXiv, and Y Combinator, then scores each individual on three separate axes using GPT-4o.
+- **Approach:** Every score links to its source. Insufficient evidence is marked as *unscorable*, and gaps in the memo are flagged rather than filled in.
+- **Team:** Four members, Hack-Nation Global AI Hackathon · [Live demo](https://foundercompass.world)
 
 #### [Live Answer Card](https://github.com/Prashasti9/live-answer-card): real-time answers during sales calls
-- **What:** hears a prospect's technical question and shows a grounded 2–3 keyword answer in about 3 seconds. Below the confidence bar it deliberately shows nothing.
-- **My part:** the retrieval lane: corpus ingestion, the retrieval module, and the Render deployment
-- **Team:** 4 people, 12-hour Prompt Driven Hackathon (Palo Alto), built prompt-first with Claude Code
+- **Overview:** Listens for a prospect's technical question and displays a grounded two-to-three-keyword answer in approximately three seconds. When confidence falls below the threshold, it intentionally displays nothing.
+- **My Contribution:** The retrieval lane, including corpus ingestion, the retrieval module, and the Render deployment.
+- **Team:** Four members, 12-hour Prompt Driven Hackathon (Palo Alto), built prompt-first with Claude Code
 
 #### [AI Shorts](https://github.com/Prashasti9/AI-News-Application): AI news in 60 words
-- **What:** an Inshorts-style phone app (PWA) that picks the 5 most important AI stories a day from ~30 sources and sends one notification
-- **How:** keyword filtering, cross-outlet de-duplication, a 0–10 importance score that penalises clickbait, and extractive summaries, all without paid AI APIs
+- **Overview:** An Inshorts-style progressive web app that selects the five most important AI stories each day from approximately 30 sources and delivers a single notification.
+- **Approach:** Keyword filtering, cross-outlet de-duplication, a 0 to 10 importance score that penalizes clickbait, and extractive summaries, all without paid AI APIs.
 - **Stack:** Python · FastAPI · Postgres (Neon) · Render · GitHub Actions
 
 ---
 
-### More projects
+### Additional Projects
 
-| Project | What it is | Stack |
+| Project | Description | Stack |
 |---|---|---|
-| [Agentic AI Payments Governance](https://github.com/Prashasti9/agentic-payments-governance-sim) | Research code: a simulation study of governance controls for AI agents in real-time payments, plus a check on the AgentCommerceBench benchmark | Python · scikit-learn · Jupyter |
-| [AI Crisis Decision Room](https://github.com/Prashasti9/AI-Crisis-Decision-Room) | Multi-agent crisis-response prototype with live public APIs and Slack alerts (IBM SkillsBuild, team project) | LangGraph · IBM watsonx.ai / Granite · Streamlit |
-| [Hospital Quality vs Spending](https://github.com/Prashasti9/hospital-quality-db) | Do hospitals that spend more per Medicare patient give better care? Six CMS datasets in a star schema (team of 5) | PostgreSQL · Metabase · Docker |
-| [Amazon Appliance Insights](https://github.com/Prashasti9/amazon_appliance_insights) | Spark RDD pipeline that cleans 2.1M Amazon reviews and joins them to product metadata (team of 5, in progress) | PySpark · Databricks · GCP |
-| [FinLLM](https://github.com/Prashasti9/FinLLM) | End-to-end AML alert review: Dagster pipeline, rules + Isolation Forest + XGBoost, human-in-the-loop retraining | Dagster · MLflow · XGBoost |
+| [Agentic AI Payments Governance](https://github.com/Prashasti9/agentic-payments-governance-sim) | Research code for a simulation study of governance controls for AI agents in real-time payments, including a validation against the AgentCommerceBench benchmark | Python · scikit-learn · Jupyter |
+| [AI Crisis Decision Room](https://github.com/Prashasti9/AI-Crisis-Decision-Room) | Multi-agent crisis-response prototype with live public APIs and Slack alerts (IBM SkillsBuild team project) | LangGraph · IBM watsonx.ai / Granite · Streamlit |
+| [Hospital Quality vs Spending](https://github.com/Prashasti9/hospital-quality-db) | Analysis of whether hospitals that spend more per Medicare patient deliver better care, using six CMS datasets in a star schema (team of five) | PostgreSQL · Metabase · Docker |
+| [Amazon Appliance Insights](https://github.com/Prashasti9/amazon_appliance_insights) | Spark RDD pipeline that cleans 2.1 million Amazon reviews and joins them to product metadata (team of five, in progress) | PySpark · Databricks · GCP |
+| [FinLLM](https://github.com/Prashasti9/FinLLM) | End-to-end anti-money-laundering alert review with a Dagster pipeline, rules, Isolation Forest, XGBoost, and human-in-the-loop retraining | Dagster · MLflow · XGBoost |
 
 ---
 
-### Stack
+### Technical Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
@@ -80,4 +80,4 @@
 
 ---
 
-<p align="center"><i>Open to AI engineering roles. Let's connect on <a href="https://www.linkedin.com/in/prashasti-srivastava-7bb41711b">LinkedIn</a>.</i></p>
+<p align="center"><i>I am open to AI engineering roles. Please connect with me on <a href="https://www.linkedin.com/in/prashasti-srivastava-7bb41711b">LinkedIn</a>.</i></p>
