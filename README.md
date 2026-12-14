@@ -58,7 +58,11 @@
 | [FinLLM](https://github.com/Prashasti9/FinLLM) | End-to-end anti-money-laundering alert review with a Dagster pipeline, rules, Isolation Forest, XGBoost, and human-in-the-loop retraining | Dagster · MLflow · XGBoost |
 
 ---
+### 🤝 Open source
 
+- **[SHAP](https://github.com/shap/shap)**, the explainability library: [accepted answer](https://github.com/shap/shap/discussions/4188) on why `KernelExplainer` works for nonlinear (polynomial) models, and when `ExactExplainer` is the better choice
+
+---
 ### Technical Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
