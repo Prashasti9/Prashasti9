@@ -60,7 +60,7 @@
 ---
 ### Open source
 
-- [![Accepted answer](https://img.shields.io/badge/SHAP-Accepted_Answer-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/shap/shap/discussions/4188) **[SHAP](https://github.com/shap/shap)**, the explainability library: answer on why `KernelExplainer` works for nonlinear (polynomial) models, and when `ExactExplainer` is the better choice
+[![Accepted answer](https://img.shields.io/badge/SHAP-Accepted_Answer-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/shap/shap/discussions/4188) **[SHAP](https://github.com/shap/shap)**, the explainability library: answer on why `KernelExplainer` works for nonlinear (polynomial) models, and when `ExactExplainer` is the better choice
 
 ---
 ### Technical Stack
